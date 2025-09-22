@@ -5,7 +5,7 @@
   <a href="https://www.linkedin.com/in/favour-enwonwu-kc/">
     <img src="https://img.shields.io/badge/LinkedIn-black?&logo=linkedin&logoColor=pink" alt="LinkedIn Badge"/>
   </a>
-  <a href="https://thetechgoddess.github.io/my_portfolio/">
+  <a href="https://my-portfolio-xi-rouge-78.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-pink?&logo=god&logoColor=white" alt="Twitter Badge"/>
   </a>
   <a href="https://twitter.com/Tech__Goddess?t=OQ9_Ywu9MShqvLcxRs41dw&s=09">
