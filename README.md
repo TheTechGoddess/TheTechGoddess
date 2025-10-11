@@ -8,9 +8,6 @@
   <a href="https://my-portfolio-xi-rouge-78.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-pink?&logo=god&logoColor=white" alt="Twitter Badge"/>
   </a>
-  <a href="https://twitter.com/Tech__Goddess?t=OQ9_Ywu9MShqvLcxRs41dw&s=09">
-    <img src="https://img.shields.io/badge/Twitter-black?&logo=twitter&logoColor=pink" alt="Twitter Badge"/>
-  </a>
 </div>
 <div align="center">
     <img src="https://komarev.com/ghpvc/?username=TheTechGoddess&style=flat-square&color=red" alt=""/>
