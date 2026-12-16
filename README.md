@@ -46,8 +46,6 @@ I work primarily in the JavaScript and TypeScript ecosystems, with experience ac
 
 ## 🧰 Technologies & Tools
 
-The icons below now have labels, so visitors can identify each technology at a glance.
-
 ### Languages
 
 <div align="center">
@@ -199,7 +197,6 @@ I'm always happy to connect with developers, exchange ideas, learn from other pe
 
 **Building. Learning. Experimenting. Improving.**
 
-*And occasionally wondering why the code worked five minutes ago.* 😅
 
 <br/>
 
