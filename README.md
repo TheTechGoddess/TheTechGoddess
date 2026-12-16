@@ -46,47 +46,96 @@ I work primarily in the JavaScript and TypeScript ecosystems, with experience ac
 
 ## 🧰 Technologies & Tools
 
+The icons below now have labels, so visitors can identify each technology at a glance.
+
 ### Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts" alt="JavaScript and TypeScript"/>
-</p>
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=js" height="42" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=ts" height="42" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td>
+</tr>
+</table>
+</div>
 
 ### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,vue,nuxt,react,nextjs,tailwind" alt="HTML, CSS, Vue, Nuxt, React, Next.js and Tailwind CSS"/>
-</p>
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=html" height="42" alt="HTML5"/><br/><sub><b>HTML5</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=css" height="42" alt="CSS3"/><br/><sub><b>CSS3</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=vue" height="42" alt="Vue.js"/><br/><sub><b>Vue.js</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=nuxt" height="42" alt="Nuxt"/><br/><sub><b>Nuxt</b></sub></td>
+</tr>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=react" height="42" alt="React"/><br/><sub><b>React</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=nextjs" height="42" alt="Next.js"/><br/><sub><b>Next.js</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=tailwind" height="42" alt="Tailwind CSS"/><br/><sub><b>Tailwind CSS</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=bootstrap" height="42" alt="Bootstrap"/><br/><sub><b>Bootstrap</b></sub></td>
+</tr>
+</table>
+</div>
 
 ### State Management & Data Fetching
 
-<p>
-  <img src="https://skillicons.dev/icons?i=pinia,redux" alt="Pinia and Redux"/>
-  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat&logo=react&logoColor=white" alt="Zustand"/>
-</p>
-
-**Also:** TanStack Query, Vuex.
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=pinia" height="42" alt="Pinia"/><br/><sub><b>Pinia</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=redux" height="42" alt="Redux"/><br/><sub><b>Redux</b></sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white" height="24" alt="Zustand"/><br/><sub><b>Zustand</b></sub></td>
+<td align="center"><img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" height="24" alt="TanStack Query"/><br/><sub><b>TanStack Query</b></sub></td>
+<td align="center"><img src="https://img.shields.io/badge/Vuex-35495E?style=flat-square&logo=vuedotjs&logoColor=white" height="24" alt="Vuex"/><br/><sub><b>Vuex</b></sub></td>
+</tr>
+</table>
+</div>
 
 ### Backend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,firebase" alt="Node.js, NestJS, Express and Firebase"/>
-</p>
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=nodejs" height="42" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=nestjs" height="42" alt="NestJS"/><br/><sub><b>NestJS</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=express" height="42" alt="Express.js"/><br/><sub><b>Express.js</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=firebase" height="42" alt="Firebase"/><br/><sub><b>Firebase</b></sub></td>
+</tr>
+</table>
+</div>
 
 ### Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,firebase" alt="MongoDB, PostgreSQL, Redis and Firebase"/>
-</p>
-
-**Also:** Firestore.
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=mongodb" height="42" alt="MongoDB"/><br/><sub><b>MongoDB</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=postgres" height="42" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=redis" height="42" alt="Redis"/><br/><sub><b>Redis</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=firebase" height="42" alt="Cloud Firestore"/><br/><sub><b>Cloud Firestore</b></sub></td>
+</tr>
+</table>
+</div>
 
 ### Tools, Design & Deployment
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,figma,vercel,netlify,docker" alt="Git, GitHub, GitLab, VS Code, Figma, Vercel, Netlify and Docker"/>
-</p>
-
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=git" height="42" alt="Git"/><br/><sub><b>Git</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=gitlab" height="42" alt="GitLab"/><br/><sub><b>GitLab</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=vscode" height="42" alt="Visual Studio Code"/><br/><sub><b>VS Code</b></sub></td>
+</tr>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=figma" height="42" alt="Figma"/><br/><sub><b>Figma</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=vercel" height="42" alt="Vercel"/><br/><sub><b>Vercel</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=netlify" height="42" alt="Netlify"/><br/><sub><b>Netlify</b></sub></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=docker" height="42" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
+</tr>
+</table>
+</div>
 ---
 
 ## 🚀 Featured Projects
